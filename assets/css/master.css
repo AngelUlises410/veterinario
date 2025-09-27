@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI';
+    
+}
+body {
+	font-family: Arial, sans-serif;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+	
+}
+
+.bienvenida{
+    background-color: #ffff ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    height: 100vh;
+    width: 100%;
+}
+
+.fondomenu{
+    background-color: rgba(251, 255, 254, 0.336) ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    height: 100vh;
+    width: 100%;
+
+}
+.container2{
+
+  
+    position: absolute;
+    left: 50%;
+    right:50%;
+    top: 48%;
+    transform: translate(-50%,-50%);
+    width: 700px;
+    height: 800px;
+    margin-top: 100px;
+    background-color: #b2e2dbd7;
+    background-position: center;
+    background-size:cover;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.social-container {
+	margin: 25px 0;
+}
+
+.social-container a {
+	border: 2px solid #e6a5a5;
+	border-radius: 50%;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0 5px;
+	height: 40px;
+	width: 40px;
+    
+}
+a {
+	color: #333;
+	font-size: 16px;
+	text-decoration: none;
+	margin: 15px 0;
+    
+}
+
+
+
+.input-box{
+    position: relative;
+}
+
+.validacion_usuario{
+    position: absolute;
+    right: 10px;
+    bottom: 35px;
+    z-index: 100;
+    font-size: 16px;
+}
+
+.validacion_contrasena{
+    position: absolute;
+    right: 10px;
+    bottom: 35px;
+    z-index: 100;
+    font-size: 16px;
+}
